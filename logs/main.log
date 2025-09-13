@@ -1,0 +1,208 @@
+2025-09-10 18:50:55,156 - __main__ - INFO - Operación completada exitosamente
+2025-09-10 18:51:47,355 - __main__ - INFO - Iniciando simulador de Contact Center...
+2025-09-10 18:51:47,438 - __main__ - ERROR - Error importando simulador: No module named 'pandas'
+2025-09-10 18:51:47,586 - __main__ - ERROR - Se encontraron errores durante la ejecución
+2025-09-10 20:24:14,825 - __main__ - INFO - Operación completada exitosamente
+2025-09-10 20:25:15,650 - __main__ - INFO - Iniciando simulador de Contact Center...
+2025-09-10 20:25:18,249 - __main__ - INFO - Simulador creado exitosamente
+2025-09-10 20:25:18,250 - __main__ - INFO - Generando datos de ejemplo...
+2025-09-10 20:25:18,250 - __main__ - ERROR - Error ejecutando simulador: 'ContactCenterSimulator' object has no attribute 'generate_sample_data'
+2025-09-10 20:25:18,251 - __main__ - ERROR - Se encontraron errores durante la ejecución
+2025-09-10 20:26:12,338 - __main__ - INFO - Iniciando simulador de Contact Center...
+2025-09-10 20:26:15,019 - __main__ - INFO - Simulador creado exitosamente
+2025-09-10 20:26:15,020 - __main__ - INFO - Ejecutando simulación de Contact Center...
+2025-09-10 20:26:15,021 - contact_center_simulator - INFO - Iniciando simulación de 90 días desde 2025-06-12
+2025-09-10 20:26:15,022 - contact_center_simulator - INFO - Generando datos para 2025-06-12
+2025-09-10 20:26:16,436 - contact_center_simulator - INFO - Progreso: 0/90 días completados
+2025-09-10 20:26:16,436 - contact_center_simulator - INFO - Generando datos para 2025-06-13
+2025-09-10 20:26:17,685 - contact_center_simulator - INFO - Generando datos para 2025-06-14
+2025-09-10 20:26:18,632 - contact_center_simulator - INFO - Generando datos para 2025-06-15
+2025-09-10 20:26:19,093 - contact_center_simulator - INFO - Generando datos para 2025-06-16
+2025-09-10 20:26:20,231 - contact_center_simulator - INFO - Generando datos para 2025-06-17
+2025-09-10 20:26:21,877 - contact_center_simulator - INFO - Generando datos para 2025-06-18
+2025-09-10 20:26:23,362 - contact_center_simulator - INFO - Generando datos para 2025-06-19
+2025-09-10 20:26:24,235 - contact_center_simulator - INFO - Generando datos para 2025-06-20
+2025-09-10 20:26:25,146 - contact_center_simulator - INFO - Generando datos para 2025-06-21
+2025-09-10 20:26:25,666 - contact_center_simulator - INFO - Generando datos para 2025-06-22
+2025-09-10 20:26:26,008 - contact_center_simulator - INFO - Progreso: 10/90 días completados
+2025-09-10 20:26:26,008 - contact_center_simulator - INFO - Generando datos para 2025-06-23
+2025-09-10 20:26:26,776 - contact_center_simulator - INFO - Generando datos para 2025-06-24
+2025-09-10 20:26:27,587 - contact_center_simulator - INFO - Generando datos para 2025-06-25
+2025-09-10 20:26:28,604 - contact_center_simulator - INFO - Generando datos para 2025-06-26
+2025-09-10 20:26:29,485 - contact_center_simulator - INFO - Generando datos para 2025-06-27
+2025-09-10 20:26:30,256 - contact_center_simulator - INFO - Generando datos para 2025-06-28
+2025-09-10 20:26:30,779 - contact_center_simulator - INFO - Generando datos para 2025-06-29
+2025-09-10 20:26:31,079 - contact_center_simulator - INFO - Generando datos para 2025-06-30
+2025-09-10 20:26:32,147 - contact_center_simulator - INFO - Generando datos para 2025-07-01
+2025-09-10 20:26:33,028 - contact_center_simulator - INFO - Generando datos para 2025-07-02
+2025-09-10 20:26:33,891 - contact_center_simulator - INFO - Progreso: 20/90 días completados
+2025-09-10 20:26:33,892 - contact_center_simulator - INFO - Generando datos para 2025-07-03
+2025-09-10 20:26:34,621 - contact_center_simulator - INFO - Generando datos para 2025-07-04
+2025-09-10 20:26:35,456 - contact_center_simulator - INFO - Generando datos para 2025-07-05
+2025-09-10 20:26:35,974 - contact_center_simulator - INFO - Generando datos para 2025-07-06
+2025-09-10 20:26:36,252 - contact_center_simulator - INFO - Generando datos para 2025-07-07
+2025-09-10 20:26:37,035 - contact_center_simulator - INFO - Generando datos para 2025-07-08
+2025-09-10 20:26:37,826 - contact_center_simulator - INFO - Generando datos para 2025-07-09
+2025-09-10 20:26:38,877 - contact_center_simulator - INFO - Generando datos para 2025-07-10
+2025-09-10 20:26:39,840 - contact_center_simulator - INFO - Generando datos para 2025-07-11
+2025-09-10 20:26:40,702 - contact_center_simulator - INFO - Generando datos para 2025-07-12
+2025-09-10 20:26:41,145 - contact_center_simulator - INFO - Progreso: 30/90 días completados
+2025-09-10 20:26:41,146 - contact_center_simulator - INFO - Generando datos para 2025-07-13
+2025-09-10 20:26:41,577 - contact_center_simulator - INFO - Generando datos para 2025-07-14
+2025-09-10 20:26:42,452 - contact_center_simulator - INFO - Generando datos para 2025-07-15
+2025-09-10 20:26:43,317 - contact_center_simulator - INFO - Generando datos para 2025-07-16
+2025-09-10 20:26:44,375 - contact_center_simulator - INFO - Generando datos para 2025-07-17
+2025-09-10 20:26:45,360 - contact_center_simulator - INFO - Generando datos para 2025-07-18
+2025-09-10 20:26:46,604 - contact_center_simulator - INFO - Generando datos para 2025-07-19
+2025-09-10 20:26:47,204 - contact_center_simulator - INFO - Generando datos para 2025-07-20
+2025-09-10 20:26:47,507 - contact_center_simulator - INFO - Generando datos para 2025-07-21
+2025-09-10 20:26:48,382 - contact_center_simulator - INFO - Generando datos para 2025-07-22
+2025-09-10 20:26:49,357 - contact_center_simulator - INFO - Progreso: 40/90 días completados
+2025-09-10 20:26:49,358 - contact_center_simulator - INFO - Generando datos para 2025-07-23
+2025-09-10 20:26:50,288 - contact_center_simulator - INFO - Generando datos para 2025-07-24
+2025-09-10 20:26:51,015 - contact_center_simulator - INFO - Generando datos para 2025-07-25
+2025-09-10 20:26:51,804 - contact_center_simulator - INFO - Generando datos para 2025-07-26
+2025-09-10 20:26:52,187 - contact_center_simulator - INFO - Generando datos para 2025-07-27
+2025-09-10 20:26:52,539 - contact_center_simulator - INFO - Generando datos para 2025-07-28
+2025-09-10 20:26:53,457 - contact_center_simulator - INFO - Generando datos para 2025-07-29
+2025-09-10 20:26:54,305 - contact_center_simulator - INFO - Generando datos para 2025-07-30
+2025-09-10 20:26:55,140 - contact_center_simulator - INFO - Generando datos para 2025-07-31
+2025-09-10 20:26:55,974 - contact_center_simulator - INFO - Generando datos para 2025-08-01
+2025-09-10 20:26:56,820 - contact_center_simulator - INFO - Progreso: 50/90 días completados
+2025-09-10 20:26:56,820 - contact_center_simulator - INFO - Generando datos para 2025-08-02
+2025-09-10 20:26:57,259 - contact_center_simulator - INFO - Generando datos para 2025-08-03
+2025-09-10 20:26:57,567 - contact_center_simulator - INFO - Generando datos para 2025-08-04
+2025-09-10 20:26:58,486 - contact_center_simulator - INFO - Generando datos para 2025-08-05
+2025-09-10 20:26:59,519 - contact_center_simulator - INFO - Generando datos para 2025-08-06
+2025-09-10 20:27:00,488 - contact_center_simulator - INFO - Generando datos para 2025-08-07
+2025-09-10 20:27:01,438 - contact_center_simulator - INFO - Generando datos para 2025-08-08
+2025-09-10 20:27:02,091 - contact_center_simulator - INFO - Generando datos para 2025-08-09
+2025-09-10 20:27:02,599 - contact_center_simulator - INFO - Generando datos para 2025-08-10
+2025-09-10 20:27:03,037 - contact_center_simulator - INFO - Generando datos para 2025-08-11
+2025-09-10 20:27:04,084 - contact_center_simulator - INFO - Progreso: 60/90 días completados
+2025-09-10 20:27:04,084 - contact_center_simulator - INFO - Generando datos para 2025-08-12
+2025-09-10 20:27:04,936 - contact_center_simulator - INFO - Generando datos para 2025-08-13
+2025-09-10 20:27:06,249 - contact_center_simulator - INFO - Generando datos para 2025-08-14
+2025-09-10 20:27:07,344 - contact_center_simulator - INFO - Generando datos para 2025-08-15
+2025-09-10 20:27:08,166 - contact_center_simulator - INFO - Generando datos para 2025-08-16
+2025-09-10 20:27:08,601 - contact_center_simulator - INFO - Generando datos para 2025-08-17
+2025-09-10 20:27:08,953 - contact_center_simulator - INFO - Generando datos para 2025-08-18
+2025-09-10 20:27:09,719 - contact_center_simulator - INFO - Generando datos para 2025-08-19
+2025-09-10 20:27:10,886 - contact_center_simulator - INFO - Generando datos para 2025-08-20
+2025-09-10 20:27:11,984 - contact_center_simulator - INFO - Generando datos para 2025-08-21
+2025-09-10 20:27:13,058 - contact_center_simulator - INFO - Progreso: 70/90 días completados
+2025-09-10 20:27:13,059 - contact_center_simulator - INFO - Generando datos para 2025-08-22
+2025-09-10 20:27:13,801 - contact_center_simulator - INFO - Generando datos para 2025-08-23
+2025-09-10 20:27:14,241 - contact_center_simulator - INFO - Generando datos para 2025-08-24
+2025-09-10 20:27:14,717 - contact_center_simulator - INFO - Generando datos para 2025-08-25
+2025-09-10 20:27:15,605 - contact_center_simulator - INFO - Generando datos para 2025-08-26
+2025-09-10 20:27:16,447 - contact_center_simulator - INFO - Generando datos para 2025-08-27
+2025-09-10 20:27:17,504 - contact_center_simulator - INFO - Generando datos para 2025-08-28
+2025-09-10 20:27:18,527 - contact_center_simulator - INFO - Generando datos para 2025-08-29
+2025-09-10 20:27:19,579 - contact_center_simulator - INFO - Generando datos para 2025-08-30
+2025-09-10 20:27:20,290 - contact_center_simulator - INFO - Generando datos para 2025-08-31
+2025-09-10 20:27:20,639 - contact_center_simulator - INFO - Progreso: 80/90 días completados
+2025-09-10 20:27:20,639 - contact_center_simulator - INFO - Generando datos para 2025-09-01
+2025-09-10 20:27:21,826 - contact_center_simulator - INFO - Generando datos para 2025-09-02
+2025-09-10 20:27:23,162 - contact_center_simulator - INFO - Generando datos para 2025-09-03
+2025-09-10 20:27:24,500 - contact_center_simulator - INFO - Generando datos para 2025-09-04
+2025-09-10 20:27:26,011 - contact_center_simulator - INFO - Generando datos para 2025-09-05
+2025-09-10 20:27:27,418 - contact_center_simulator - INFO - Generando datos para 2025-09-06
+2025-09-10 20:27:28,185 - contact_center_simulator - INFO - Generando datos para 2025-09-07
+2025-09-10 20:27:28,765 - contact_center_simulator - INFO - Generando datos para 2025-09-08
+2025-09-10 20:27:29,905 - contact_center_simulator - INFO - Generando datos para 2025-09-09
+2025-09-10 20:27:30,964 - contact_center_simulator - INFO - Simulación completada. Total llamadas generadas: 208357
+2025-09-10 20:27:32,098 - __main__ - ERROR - Error ejecutando simulador: 'total_calls'
+2025-09-10 20:27:32,245 - __main__ - ERROR - Se encontraron errores durante la ejecución
+2025-09-10 20:30:56,853 - __main__ - INFO - Ejecutando tests...
+2025-09-10 20:31:23,760 - __main__ - ERROR - Se encontraron errores durante la ejecución
+2025-09-10 20:46:22,512 - __main__ - INFO - Iniciando simulador de Contact Center...
+2025-09-10 20:46:24,391 - __main__ - INFO - Simulador creado exitosamente
+2025-09-10 20:46:24,392 - __main__ - INFO - Ejecutando simulación de Contact Center...
+2025-09-10 20:46:24,393 - contact_center_simulator - INFO - Iniciando simulación de 90 días desde 2025-06-12
+2025-09-10 20:46:24,393 - contact_center_simulator - INFO - Generando datos para 2025-06-12
+2025-09-10 20:46:25,149 - contact_center_simulator - INFO - Progreso: 0/90 días completados
+2025-09-10 20:46:25,150 - contact_center_simulator - INFO - Generando datos para 2025-06-13
+2025-09-10 20:46:25,726 - contact_center_simulator - INFO - Generando datos para 2025-06-14
+2025-09-10 20:46:26,102 - contact_center_simulator - INFO - Generando datos para 2025-06-15
+2025-09-10 20:46:26,369 - contact_center_simulator - INFO - Generando datos para 2025-06-16
+2025-09-10 20:46:27,057 - contact_center_simulator - INFO - Generando datos para 2025-06-17
+2025-09-10 20:46:27,728 - contact_center_simulator - INFO - Generando datos para 2025-06-18
+2025-09-10 20:46:28,456 - contact_center_simulator - INFO - Generando datos para 2025-06-19
+2025-09-10 20:46:29,180 - contact_center_simulator - INFO - Generando datos para 2025-06-20
+2025-09-10 20:46:29,749 - contact_center_simulator - INFO - Generando datos para 2025-06-21
+2025-09-10 20:46:30,122 - contact_center_simulator - INFO - Generando datos para 2025-06-22
+2025-09-10 20:46:30,390 - contact_center_simulator - INFO - Progreso: 10/90 días completados
+2025-09-10 20:46:30,391 - contact_center_simulator - INFO - Generando datos para 2025-06-23
+2025-09-10 20:46:31,003 - contact_center_simulator - INFO - Generando datos para 2025-06-24
+2025-09-10 20:46:31,724 - contact_center_simulator - INFO - Generando datos para 2025-06-25
+2025-09-10 20:46:32,457 - contact_center_simulator - INFO - Generando datos para 2025-06-26
+2025-09-10 20:46:33,120 - contact_center_simulator - INFO - Generando datos para 2025-06-27
+2025-09-10 20:46:33,757 - contact_center_simulator - INFO - Generando datos para 2025-06-28
+2025-09-10 20:46:34,131 - contact_center_simulator - INFO - Generando datos para 2025-06-29
+2025-09-10 20:46:34,399 - contact_center_simulator - INFO - Generando datos para 2025-06-30
+2025-09-10 20:46:35,009 - contact_center_simulator - INFO - Generando datos para 2025-07-01
+2025-09-10 20:46:35,605 - contact_center_simulator - INFO - Generando datos para 2025-07-02
+2025-09-10 20:46:36,309 - contact_center_simulator - INFO - Progreso: 20/90 días completados
+2025-09-10 20:46:36,310 - contact_center_simulator - INFO - Generando datos para 2025-07-03
+2025-09-10 20:46:36,904 - contact_center_simulator - INFO - Generando datos para 2025-07-04
+2025-09-10 20:46:37,493 - contact_center_simulator - INFO - Generando datos para 2025-07-05
+2025-09-10 20:46:37,820 - contact_center_simulator - INFO - Generando datos para 2025-07-06
+2025-09-10 20:46:38,055 - contact_center_simulator - INFO - Generando datos para 2025-07-07
+2025-09-10 20:46:38,668 - contact_center_simulator - INFO - Generando datos para 2025-07-08
+2025-09-10 20:46:39,262 - contact_center_simulator - INFO - Generando datos para 2025-07-09
+2025-09-10 20:46:39,905 - contact_center_simulator - INFO - Generando datos para 2025-07-10
+2025-09-10 20:46:40,539 - contact_center_simulator - INFO - Generando datos para 2025-07-11
+2025-09-10 20:46:41,053 - contact_center_simulator - INFO - Generando datos para 2025-07-12
+2025-09-10 20:46:41,580 - contact_center_simulator - INFO - Progreso: 30/90 días completados
+2025-09-10 20:46:41,580 - contact_center_simulator - INFO - Generando datos para 2025-07-13
+2025-09-10 20:46:41,830 - contact_center_simulator - INFO - Generando datos para 2025-07-14
+2025-09-10 20:46:42,492 - contact_center_simulator - INFO - Generando datos para 2025-07-15
+2025-09-10 20:46:43,310 - contact_center_simulator - INFO - Generando datos para 2025-07-16
+2025-09-10 20:46:43,964 - contact_center_simulator - INFO - Generando datos para 2025-07-17
+2025-09-10 20:46:44,570 - contact_center_simulator - INFO - Generando datos para 2025-07-18
+2025-09-10 20:46:45,095 - contact_center_simulator - INFO - Generando datos para 2025-07-19
+2025-09-10 20:46:45,479 - contact_center_simulator - INFO - Generando datos para 2025-07-20
+2025-09-10 20:46:45,719 - contact_center_simulator - INFO - Generando datos para 2025-07-21
+2025-09-10 20:46:46,261 - contact_center_simulator - INFO - Generando datos para 2025-07-22
+2025-09-10 20:46:46,869 - contact_center_simulator - INFO - Progreso: 40/90 días completados
+2025-09-10 20:46:46,870 - contact_center_simulator - INFO - Generando datos para 2025-07-23
+2025-09-10 20:46:47,603 - contact_center_simulator - INFO - Generando datos para 2025-07-24
+2025-09-10 20:46:48,206 - contact_center_simulator - INFO - Generando datos para 2025-07-25
+2025-09-10 20:46:48,710 - contact_center_simulator - INFO - Generando datos para 2025-07-26
+2025-09-10 20:46:49,041 - contact_center_simulator - INFO - Generando datos para 2025-07-27
+2025-09-10 20:46:49,284 - contact_center_simulator - INFO - Generando datos para 2025-07-28
+2025-09-10 20:46:49,897 - contact_center_simulator - INFO - Generando datos para 2025-07-29
+2025-09-10 20:46:50,489 - contact_center_simulator - INFO - Generando datos para 2025-07-30
+2025-09-10 20:46:51,147 - contact_center_simulator - INFO - Generando datos para 2025-07-31
+2025-09-10 20:46:51,775 - contact_center_simulator - INFO - Generando datos para 2025-08-01
+2025-09-10 20:46:52,564 - contact_center_simulator - INFO - Progreso: 50/90 días completados
+2025-09-10 20:46:52,565 - contact_center_simulator - INFO - Generando datos para 2025-08-02
+2025-09-10 20:46:53,058 - contact_center_simulator - INFO - Generando datos para 2025-08-03
+2025-09-10 20:46:53,371 - contact_center_simulator - INFO - Generando datos para 2025-08-04
+2025-09-10 20:46:54,096 - contact_center_simulator - INFO - Generando datos para 2025-08-05
+2025-09-10 20:46:54,984 - contact_center_simulator - INFO - Generando datos para 2025-08-06
+2025-09-10 20:46:55,817 - contact_center_simulator - INFO - Generando datos para 2025-08-07
+2025-09-10 20:46:56,699 - contact_center_simulator - INFO - Generando datos para 2025-08-08
+2025-09-10 20:46:57,315 - contact_center_simulator - INFO - Generando datos para 2025-08-09
+2025-09-10 20:46:57,777 - contact_center_simulator - INFO - Generando datos para 2025-08-10
+2025-09-10 20:46:58,190 - contact_center_simulator - INFO - Generando datos para 2025-08-11
+2025-09-10 20:46:59,168 - contact_center_simulator - INFO - Progreso: 60/90 días completados
+2025-09-10 20:46:59,169 - contact_center_simulator - INFO - Generando datos para 2025-08-12
+2025-09-10 20:46:59,880 - contact_center_simulator - INFO - Generando datos para 2025-08-13
+2025-09-10 20:47:00,622 - contact_center_simulator - INFO - Generando datos para 2025-08-14
+2025-09-10 20:47:01,586 - contact_center_simulator - INFO - Generando datos para 2025-08-15
+2025-09-10 20:47:02,322 - contact_center_simulator - INFO - Generando datos para 2025-08-16
+2025-09-10 20:47:02,731 - contact_center_simulator - INFO - Generando datos para 2025-08-17
+2025-09-10 20:47:03,023 - contact_center_simulator - INFO - Generando datos para 2025-08-18
+2025-09-10 20:47:03,750 - contact_center_simulator - INFO - Generando datos para 2025-08-19
+2025-09-10 20:47:04,550 - contact_center_simulator - INFO - Generando datos para 2025-08-20
+2025-09-10 20:47:05,306 - contact_center_simulator - INFO - Generando datos para 2025-08-21
+2025-09-10 20:47:06,153 - contact_center_simulator - INFO - Progreso: 70/90 días completados
+2025-09-10 20:47:06,153 - contact_center_simulator - INFO - Generando datos para 2025-08-22
+2025-09-10 20:47:06,768 - contact_center_simulator - INFO - Generando datos para 2025-08-23
+2025-09-10 20:47:07,143 - contact_center_simulator - INFO - Generando datos para 2025-08-24
+2025-09-10 20:47:07,416 - contact_center_simulator - INFO - Generando datos para 2025-08-25
+2025-09-10 20:47:08,031 - contact_center_simulator - INFO - Generando datos para 2025-08-26
+2025-09-10 20:49:53,452 - __main__ - INFO - Ejecutando tests...
+2025-09-10 20:50:02,092 - __main__ - ERROR - Se encontraron errores durante la ejecución
